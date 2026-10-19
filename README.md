@@ -9,7 +9,7 @@ I focus on **systems engineering**, and extend that work into desktop automation
 
 | Project | Engineering question | Evidence |
 | --- | --- | --- |
-| [RamFlow](https://github.com/homesweetlove/RamFlow) | How can a constrained Windows PC manage resources without disrupting active work? | [Architecture](https://github.com/homesweetlove/RamFlow/blob/main/docs/NATIVE_ARCHITECTURE.md) · [Validation](https://github.com/homesweetlove/RamFlow/blob/main/docs/VALIDATION.md) |
+| [RamFlow](https://github.com/homesweetlove/RamFlow) | How can a constrained Windows PC manage resources without disrupting active work? | [Case study](https://github.com/homesweetlove/RamFlow/blob/main/docs/ENGINEERING_CASE_STUDY.md) · [Validation](https://github.com/homesweetlove/RamFlow/blob/main/docs/VALIDATION.md) |
 | [Claude/Codex Usage Widget](https://github.com/homesweetlove/ClaudeCodexUsageWidget) | What can be displayed from local usage metadata without triggering model requests? | Local-first utility · unavailable-data handling |
 | [Payroll Manager](https://github.com/homesweetlove/payroll-manager) | How should attendance inputs and wage-calculation rules be organized in a web application? | React / TypeScript application |
 
