@@ -1,4 +1,4 @@
-# @homesweetlove
+# homesweetlove
 
 Computer Science undergraduate building reliable, resource-aware software.
 I focus on **systems engineering**, and extend that work into desktop automation, mobile products, and human-centered research.
