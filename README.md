@@ -20,7 +20,7 @@ Building practical software for **resource-constrained systems**, **mobile exper
 
 ### Engineering in practice: RamFlow
 
-In a controlled **single-PC** study with synthetic background contention, four foreground Chrome / VS Code workflows showed **45–49% lower median p95 latency** across five paired blocks per workflow. The study covered **1,200 feature operations** and recorded the cost to background throughput. These results describe the tested setup—not a universal performance claim.
+In a controlled **single-PC** study with synthetic background contention, four foreground Chrome / VS Code workflows showed **45–49% lower median p95 latency** across five paired blocks per workflow. The study covered **1,200 feature operations** and recorded the cost to background throughput. 
 
 [Study details](https://github.com/homesweetlove/RamFlow/blob/main/docs/REAL_APP_STUDY.ko.md) · [Raw trial data](https://github.com/homesweetlove/RamFlow/blob/main/docs/evidence/2026-11-10-real-apps/trials.csv)
 
