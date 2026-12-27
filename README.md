@@ -1,32 +1,114 @@
-# i_so_free · @homesweetlove
+<div align="center">
 
-Computer science undergraduate and student researcher at Daegu Catholic University. I study how CPU scheduling affects response time and how to find bottlenecks in PyTorch models.
+# Bonggeun Jung
 
-대구가톨릭대학교 컴퓨터공학과 학부연구생입니다. 운영체제의 자원 관리와 딥러닝 모델 진단을 연구하고, 표면근전도로 팔꿈치 각도를 추정하는 실험을 진행하고 있습니다.
+**`@homesweetlove`** · i_so_free · Seoul, South Korea
 
-[Portfolio](https://homesweetlove.github.io/) · [Case studies](https://homesweetlove.github.io/work.html) · [Resume](https://homesweetlove.github.io/resume.html) · [CV](https://homesweetlove.github.io/cv.html) · [LinkedIn](https://www.linkedin.com/in/homesweetlove/)
+Systems Performance · AI Agents & Security · ML Tooling
 
-## Selected work
+PyTorch · Rust · Python
 
-| Project | What I tested | Explore |
-| --- | --- | --- |
-| [TorchClinic](https://github.com/homesweetlove/torchclinic) | Which PyTorch layers slow a model down? | [ResNet-18 CPU report](https://homesweetlove.github.io/torchclinic.html) |
-| [RamFlow Linux](https://github.com/homesweetlove/RamFlow_Linux) | How do CPU groups affect Chrome latency? | [Compare 8 VM configurations](https://homesweetlove.github.io/work.html#ramflow-linux) |
-| [RamFlow Windows](https://github.com/homesweetlove/RamFlow_Windows) | What do background jobs give up for a faster foreground app? | [English and Korean reports](https://github.com/homesweetlove/RamFlow_Windows/tree/main/paper) |
-| [Surface EMG](https://github.com/homesweetlove/semg_kd.lab) | Can smaller models estimate elbow angle more accurately with a teacher? | [Compare 6 models](https://homesweetlove.github.io/work.html#semg) |
-| [Test Failure Triage](https://github.com/homesweetlove/test-failure-triage-agent) | Why did a simulated agent keep calling the same failing tool? | [Compare traces](https://homesweetlove.github.io/test-failure-triage-agent/) |
-| [Subject Japan](https://github.com/homesweetlove/Subject-Japan) | How can travelers ask for sizes offline? | [App screenshots](https://homesweetlove.github.io/work.html#subject-japan) |
+[![Portfolio](https://img.shields.io/badge/Portfolio-homesweetlove.github.io-24292F?style=flat-square)](https://homesweetlove.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-homesweetlove-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/homesweetlove/) [![Resume](https://img.shields.io/badge/Resume-homesweetlove.github.io-24292F?style=flat-square)](https://homesweetlove.github.io/resume.html) [![CV](https://img.shields.io/badge/CV-Academic%20record-24292F?style=flat-square)](https://homesweetlove.github.io/cv.html)
+
+[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://github.com/homesweetlove/RamFlow_Linux) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/homesweetlove/torchclinic) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://github.com/homesweetlove/torchclinic) [![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)](https://github.com/homesweetlove/RamFlow_Windows) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/homesweetlove/RamFlow_Linux)
+
+</div>
+
+Computer science undergraduate and student researcher at Daegu Catholic University. I measure CPU scheduling and foreground latency, profile PyTorch bottlenecks, and build agent tooling with explicit traces, approval gates, and documented limits.
+
+대구가톨릭대학교 컴퓨터공학과 학부연구생입니다. CPU 스케줄링, PyTorch 모델 진단, 에이전트 추적과 보안 경계를 측정하고 기록합니다.
+
+[Case studies](https://homesweetlove.github.io/work.html) · [Credentials](https://homesweetlove.github.io/credentials.html) · [GitHub](https://github.com/homesweetlove)
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/homesweetlove/RamFlow_Linux">RamFlow Linux</a></strong><br>
+      Rust · cgroups · CPU scheduling<br><br>
+      Chooses task or session priority control from run-queue delay and cgroup membership, then restores the previous settings.<br><br>
+      <a href="https://homesweetlove.github.io/work.html#ramflow-linux">8 VM configurations</a> ·
+      <a href="https://github.com/homesweetlove/RamFlow_Linux/blob/main/docs/evidence/2026-11-26-cgroup-scaling/README.md">Chrome study</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/homesweetlove/RamFlow_Windows">RamFlow Windows</a></strong><br>
+      C# · .NET · WPF<br><br>
+      Lets selected background jobs yield CPU time so the foreground app stays responsive, and restores priorities when contention ends.<br><br>
+      <a href="https://github.com/homesweetlove/RamFlow_Windows/tree/main/paper">English / Korean reports</a> ·
+      <a href="https://github.com/homesweetlove/RamFlow_Windows/blob/main/docs/REAL_APP_STUDY.ko.md">App study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/homesweetlove/torchclinic">TorchClinic</a></strong><br>
+      Python · PyTorch<br><br>
+      Profiles module time, memory, and activations, then ranks likely optimizations by the strength of the measurement.<br><br>
+      <a href="https://homesweetlove.github.io/torchclinic.html">ResNet-18 CPU report</a> ·
+      <a href="https://github.com/homesweetlove/torchclinic/blob/main/docs/technical_report.md">Technical report</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/homesweetlove/test-failure-triage-agent">Test Failure Triage Agent</a></strong><br>
+      Python · Sentry · pytest<br><br>
+      Traces a simulated agent that kept calling a failing tool, then compares the failing and corrected runs on synthetic logs.<br><br>
+      <a href="https://homesweetlove.github.io/test-failure-triage-agent/">Compare traces</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/homesweetlove/semg_kd.lab">sEMG elbow-angle lab</a></strong><br>
+      Python · signal processing<br><br>
+      Estimates elbow angle from surface EMG and compares direct training with knowledge distillation across six model families.<br><br>
+      <a href="https://homesweetlove.github.io/work.html#semg">Compare 6 models</a> ·
+      <a href="https://github.com/homesweetlove/semg_kd.lab/blob/main/README.en.md">English overview</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/homesweetlove/Luma">Luma</a></strong><br>
+      WinUI 3 · WebView2 · C#<br><br>
+      Windows browser preview with local automation that asks for approval before handing a task to AI.<br><br>
+      <a href="https://homesweetlove.github.io/work.html">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" colspan="2">
+      <strong><a href="https://github.com/homesweetlove/paper-assistant">Paper Assistant</a></strong><br>
+      Python · offline review<br><br>
+      Reviews Korean academic manuscripts and reports on the desktop, with optional AI drafting tools that stay behind a confirmation step.<br><br>
+      <a href="https://github.com/homesweetlove/paper-assistant/releases">Releases</a>
+    </td>
+  </tr>
+</table>
+
+## Focus
+
+**Systems performance.** Foreground latency, reversible priority changes, and the throughput a background job gives up. RamFlow Linux and RamFlow Windows are the current implementations.
+
+**AI agents and security.** Trace the failing tool call, keep untrusted content marked, and leave execution behind an explicit approval. Test Failure Triage Agent, Luma, and the Sentry Agent Tracing Challenge submission sit in this area.
+
+**ML tooling.** Find the PyTorch module that actually costs runtime, and evaluate compact models with the same protocol as the teacher. TorchClinic, the sEMG lab, and Paper Assistant are the public tools.
+
+I define the constraint first, compare alternatives, measure the result, and keep unverified claims labeled as unverified.
+
+## More public work
+
+- [Subject Japan](https://github.com/homesweetlove/Subject-Japan) — offline Japanese shopping phrases, saved sizes, and on-device translation/OCR. [Screenshots](https://homesweetlove.github.io/work.html#subject-japan)
+- [MusicCut](https://github.com/homesweetlove/MusicCut) — Android multitrack editing, DSP, and optional on-device stem separation.
+- [YeaAnBus](https://github.com/homesweetlove/YeaAnBus-OpenSource) — Android transit information for Andong and Yecheon.
+- [IDEONQ Clinic](https://github.com/homesweetlove/ideonq-clinic) — [interactive demo](https://ideonq-clinic.vercel.app) with synthetic records.
+- [Daily IT News](https://github.com/homesweetlove/Daily_IT_News) — [Korean articles and English translations](https://github.com/homesweetlove/Daily_IT_News/blob/main/news/en/README.md).
+- [Payroll Manager](https://github.com/homesweetlove/payroll-manager) — attendance processing and spreadsheet exports.
+- [Club Recruitment](https://github.com/homesweetlove/club_recruitment) — club introduction, recruitment, and study archive.
 
 <details>
-<summary>Measurements, limitations and source data</summary>
+<summary>Measurements, limitations, and source data</summary>
 
 ### [TorchClinic](https://github.com/homesweetlove/torchclinic) · Python, PyTorch
 
-A profiler that measures module time, memory and activation statistics, then ranks possible optimizations by the strength of the evidence. Across eight architectures on one NVIDIA GB10, the detector found **90% of injected bottlenecks costing at least 10% of runtime**. It flagged none of 197 harmless cases. Hook overhead and fused Transformer paths limit what it can measure.
+A profiler that measures module time, memory, and activation statistics, then ranks possible optimizations by the strength of the evidence. Across eight architectures on one NVIDIA GB10, the detector found **90% of injected bottlenecks costing at least 10% of runtime**. It flagged none of 197 harmless cases. Hook overhead and fused Transformer paths limit what it can measure.
 
 [Run the example](https://github.com/homesweetlove/torchclinic#quick-start) · [Technical report](https://github.com/homesweetlove/torchclinic/blob/main/docs/technical_report.md) · [v0.1.0 and raw data](https://github.com/homesweetlove/torchclinic/releases/tag/v0.1.0)
 
-### RamFlow · Rust, C# and operating systems
+### RamFlow · Rust, C#, and operating systems
 
 How much responsiveness can a foreground app gain when selected background jobs yield CPU time?
 
@@ -42,21 +124,10 @@ Compared large teachers with directly trained and distilled students across six 
 </details>
 
 <details>
-<summary>More public projects</summary>
-
-- [MusicCut](https://github.com/homesweetlove/MusicCut) — Android multitrack editing, DSP and optional on-device stem separation.
-- [Luma](https://github.com/homesweetlove/Luma) — WinUI 3 and WebView2 browser preview with user-approved automation.
-- [YeaAnBus](https://github.com/homesweetlove/YeaAnBus-OpenSource) — Android transit information for Andong and Yecheon.
-- [IDEONQ Clinic](https://github.com/homesweetlove/ideonq-clinic) — [interactive demo](https://ideonq-clinic.vercel.app) with synthetic records.
-- [Daily IT News](https://github.com/homesweetlove/Daily_IT_News) — [Korean articles and English translations](https://github.com/homesweetlove/Daily_IT_News/blob/main/news/en/README.md).
-- [Payroll Manager](https://github.com/homesweetlove/payroll-manager) — attendance processing and spreadsheet exports.
-- [Club Recruitment](https://github.com/homesweetlove/club_recruitment) — club introduction, recruitment and study archive.
-
-</details>
-
-## Certifications & badges
+<summary>Certifications and badges</summary>
 
 44 AI and security credentials earned on December 26–27, 2026 — 38 with a public verification link. Every certificate is issued to Bonggeun Jung.
+
 2026년 12월 26~27일 이틀 동안 취득한 AI·보안 수료증·배지 44종(공개 검증 링크 38종)입니다.
 
 | Provider | Credential | Result | Verify |
@@ -94,7 +165,10 @@ Also completed without a public link: Google Skills — Introduction to Generati
 
 [Credly profile (12 badges)](https://www.credly.com/users/bonggeun-jung) · [OpenAI Academy wallet (11 credentials)](https://oaiacademy.credential.net/profile/bonggeunjung837823/wallet) · [Portfolio credentials page](https://homesweetlove.github.io/credentials.html)
 
-## Selected competitions & benchmarks
+</details>
+
+<details>
+<summary>Selected competitions and benchmarks</summary>
 
 Results as of December 26, 2026. · 2026년 12월 26일 기준 참가·실측 기록입니다.
 
@@ -105,3 +179,5 @@ Results as of December 26, 2026. · 2026년 12월 26일 기준 참가·실측 �
 | FINAL-Bench ViKernel-RedTeam · AI Model Hacking Hackathon (Season 1) | 4,700 pts (47 Tier S) — tied 4th | [Benchmark](https://huggingface.co/spaces/FINAL-Bench/ViKernel-RedTeam) |
 | CLIC 2027 — 8th Challenge on Learned Image Compression (Image CPU track, team DOUNOR) | Validation at 0.3 / 0.15 / 0.075 bpp: 31.43 / 28.67 / 25.89 dB PSNR, 36–38 s CPU decode | [Challenge](https://clic2027.compression.cc/) |
 | CrunchDAO — DataCrunch Equity Market Neutral #2 | Registered; first valid runs submitted and active model `dounor-datacrunch2` selected (public out-of-sample score −0.00185) | [Competition](https://hub.crunchdao.com/competitions/datacrunch-2) |
+
+</details>
