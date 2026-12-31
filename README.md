@@ -1,3 +1,13 @@
+<p align="center">
+  <strong>English</strong> |
+  <a href="https://github.com/homesweetlove/homesweetlove/blob/main/README.ko.md">한국어</a> |
+  <a href="https://github.com/homesweetlove/homesweetlove/blob/main/README.ja.md">日本語</a> |
+  <a href="https://github.com/homesweetlove/homesweetlove/blob/main/README.zh-CN.md">简体中文</a> |
+  <a href="https://github.com/homesweetlove/homesweetlove/blob/main/README.es.md">Español</a> |
+  <a href="https://github.com/homesweetlove/homesweetlove/blob/main/README.de.md">Deutsch</a> |
+  <a href="https://github.com/homesweetlove/homesweetlove/blob/main/README.fr.md">Français</a>
+</p>
+
 <div align="center">
 
 # Bonggeun Jung
@@ -15,8 +25,6 @@ PyTorch · Rust · Python
 </div>
 
 Computer science undergraduate and student researcher at Daegu Catholic University. I measure CPU scheduling and foreground latency, profile PyTorch bottlenecks, and build agent tooling with explicit traces, approval gates, and documented limits.
-
-대구가톨릭대학교 컴퓨터공학과 학부연구생입니다. CPU 스케줄링, PyTorch 모델 진단, 에이전트 추적과 보안 경계를 측정하고 기록합니다.
 
 [Case studies](https://homesweetlove.github.io/work.html) · [Credentials](https://homesweetlove.github.io/credentials.html) · [GitHub](https://github.com/homesweetlove)
 
@@ -128,8 +136,6 @@ Compared large teachers with directly trained and distilled students across six 
 
 54 credentials — 46 with a public verification link — covering AI, security, data, developer certifications, industry academies and drone licences. Every certificate is issued to Bonggeun Jung.
 
-AI·보안 수료증·배지와 데이터·개발 자격, 산업 아카데미, 드론 자격 54종(공개 검증 링크 46종)입니다.
-
 | Provider | Credential | Result | Verify |
 | --- | --- | --- | --- |
 | Cisco Networking Academy | Introduction to Cybersecurity (Ver. 3.0) | Final exam 100% | [Credly](https://www.credly.com/badges/049beea4-505a-40ca-91ea-8941c2bd9a89/public_url) |
@@ -180,7 +186,7 @@ Also completed without a public link: Google Skills — Introduction to Generati
 <details>
 <summary>Selected competitions and benchmarks</summary>
 
-Confirmed public results. · 공개 확인된 참가·실측 기록입니다.
+Confirmed public results.
 
 | Benchmark | Result | Evidence |
 | --- | --- | --- |
